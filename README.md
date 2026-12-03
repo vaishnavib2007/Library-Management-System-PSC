@@ -185,7 +185,7 @@ These features are not included in the current version.
 
 ## 14. GitHub Repository
 
-Repository Link: To be updated after publishing the project.
+Repository Link: https://github.com/vaishnavib2007/Library-Management-System-PSC
 
 ---
 
