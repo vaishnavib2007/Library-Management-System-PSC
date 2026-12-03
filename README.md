@@ -122,26 +122,13 @@ This version does not use JSON, text files, file handling or database connectivi
 4. Run the application from the project directory:
 
 ```bash
-python main.py
+python library_management.py
 ```
 
 5. Select an option from the main menu.
 6. Follow the instructions displayed on the terminal.
 
-## 10. Run the Tests
-
-The project includes standard-library `unittest` tests for adding, displaying,
-searching, issuing and returning books, library statistics, and the complete
-menu workflow. They use in-memory data and do not create or modify persistent
-library records.
-
-Run them from the project directory:
-
-```bash
-python -m unittest -v
-```
-
-## 11. Sample Main Menu
+## 10. Sample Main Menu
 
 ```text
 ======================================
@@ -159,7 +146,7 @@ python -m unittest -v
 Enter your choice (1-7):
 ```
 
-## 12. Future Enhancements
+## 11. Future Enhancements
 
 The following features can be considered for future versions:
 
@@ -172,7 +159,7 @@ The following features can be considered for future versions:
 
 These features are not included in the current version.
 
-## 13. Project Team
+## 12. Project Team
 
 **College:** MIT Vishwaprayag University, Solapur
 
@@ -183,14 +170,12 @@ These features are not included in the current version.
 1. Member 1 – Name: Vaishnavi B Birajdar | PRN: SCFU126091
 2. Member 2 – Name: | PRN: SCFU126086
 
-## 14. GitHub Repository
+## 13. GitHub Repository
 
-Repository Link: https://github.com/vaishnavib2007/Library-Management-System-PSC
+Repository Link: To be updated after publishing the project.
 
 ---
 
-**Project:** Library Management System
-
-**Version:** 1.0 – Without File Handling
-
+**Project:** Library Management System  
+**Version:** 1.0 – Without File Handling  
 **Language:** Python
